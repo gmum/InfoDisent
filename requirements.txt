@@ -1,0 +1,22 @@
+# Core deep learning
+torch>=2.1.0
+torchvision>=0.16.0
+
+# Training utilities
+tqdm>=4.66.0
+tabulate>=0.9.0
+
+# Experiment utilities
+numpy>=1.24.0
+pandas>=2.0.0
+scipy>=1.11.0
+Pillow>=10.0.0
+matplotlib>=3.7.0
+
+# Optional: experiment tracking
+wandb>=0.16.0        # remove if not using W&B
+
+# Optional: CLIP (needed for clip_nn_consistency experiment)
+# Install ONE of the following:
+#   pip install git+https://github.com/openai/CLIP.git
+#   pip install open-clip-torch>=2.20.0
